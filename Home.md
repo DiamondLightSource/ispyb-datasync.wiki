@@ -46,7 +46,7 @@ This table says which sessions the persons are on.
 # ProposalHasPerson table
 This table says which proposals the persons are on. This is not used by SynchWeb.
 
-SessionType table
+# SessionType table
 This says something about what kind of session it is. A session can in principle be of multiple types.
 
 * sessionId: a reference to the session row. Mandatory.
