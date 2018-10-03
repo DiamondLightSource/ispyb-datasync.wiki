@@ -5,7 +5,7 @@ Here are the exact columns we populate in the Diamond ISPyB database and explana
 * proposalCode: a varchar (string) such as 'mx', 'cm', 'in', etcetera 
 * proposalNumber: an integer (although this is a varchar (string) column
 * title: the title of the proposal, e.g. 'X-ray diffraction study of ....'
-* externalId: This is a reference back to the particular row in the user office database table where this proposal originated. At Diamond our user office database uses UUIDs (e.g. 123e4567-e89b-12d3-a456-426655440000), so this is a UUID. The data type of the column is binary(16) for optimal storage. This column is not mandatory and not used by SynchWeb.
+* externalId: This is a reference back to the particular row in the user office database table where this proposal originated. At Diamond our user office database uses UUIDs (e.g. 123e4567-e89b-12d3-a456-426655440000). The data type of the column is binary(16) for optimal storage. This column is not mandatory and not used by SynchWeb.
 * personId: This is a reference to a row in the Person table. I think this person is meant to be the Principal Investigator of the proposal. This is a mandatory column. At Diamond we store the PI elsewhere, so we don't really bother with this column, and only "fake" populate it with a '1' to point to the first person who happens to be in the Person table. 
 * blTimeStamp: This is a timestamp that shows when the table was last updated. If left empty on creation, it will default to the current time. 
 
